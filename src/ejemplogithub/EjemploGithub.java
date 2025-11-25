@@ -17,6 +17,7 @@ public class EjemploGithub {
         
         
         System.out.println("Bienvenido a Programacion Orientado a Objetos");
+        System.out.println("Hola que tal");
     }
     
 }
